@@ -1,0 +1,520 @@
+
+/* General website styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #14141a;
+    color: white;
+    line-height: 1.6;
+}
+
+/* Website header */
+
+header {
+    background-color: #20202a;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: #b78aff;
+    margin: 0;
+}
+
+/* Navigation bar */
+
+.topnav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.topnav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.topnav a:hover {
+    color: #b78aff;
+}
+
+.topnav a.active {
+    color: #b78aff;
+    border-bottom: 2px solid #b78aff;
+}
+
+/* Main website content */
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 25px;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+h2 {
+    font-size: 28px;
+}
+
+h3 {
+    color: #b78aff;
+}
+
+p {
+    color: #cccccc;
+}
+
+/* Homepage welcome section */
+
+.hero1 {
+    background-color: #272039;
+    padding: 70px 25px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.hero1 h2 {
+    font-size: 36px;
+    margin-top: 0;
+}
+
+.hero1 p {
+    margin-bottom: 25px;
+}
+
+/* Website buttons */
+
+.button,
+button {
+    display: inline-block;
+    background-color: #7138cc;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 15px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+.button:hover,
+button:hover {
+    background-color: #5925a8;
+}
+
+/* Gaming equipment cards */
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card-container article {
+    flex: 1;
+    min-width: 220px;
+}
+
+article {
+    background-color: #24242e;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #44444e;
+    margin-bottom: 15px;
+}
+
+article h3 {
+    margin-top: 0;
+}
+
+article:hover {
+    border-color: #b78aff;
+}
+
+/* Website links */
+
+main a:not(.button) {
+    color: #b78aff;
+    text-decoration: underline;
+}
+
+main a:not(.button):hover {
+    color: white;
+}
+
+/* Additional help section */
+
+aside {
+    background-color: #272039;
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+aside a {
+    margin-right: 15px;
+}
+
+/* Forms and questionnaires */
+
+form {
+    background-color: #24242e;
+    padding: 25px;
+    border-radius: 8px;
+    max-width: 600px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    max-width: 450px;
+    padding: 12px;
+    margin-top: 8px;
+    margin-bottom: 10px;
+    background-color: #34343f;
+    color: white;
+    border: 1px solid #888888;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* Mouse Finder recommendation */
+
+#mouse-result {
+    background-color: #272039;
+    color: #d8baff;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 4px solid #b78aff;
+}
+
+/* Accessibility and keyboard navigation */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #d8baff;
+    outline-offset: 3px;
+}
+
+/* Responsive images */
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+/* Website footer */
+
+footer {
+    background-color: #20202a;
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #44444e;
+}
+
+footer a {
+    display: inline-block;
+    color: #cccccc;
+    text-decoration: none;
+    margin: 8px;
+}
+
+footer a:hover {
+    color: #b78aff;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+/* Responsive design for mobile devices */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .topnav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    .hero1 {
+        padding: 40px 15px;
+    }
+
+    .hero1 h2 {
+        font-size: 28px;
+    }
+
+    .card-container {
+        flex-direction: column;
+    }
+
+    .card-container article {
+        min-width: 0;
+    }
+
+    form {
+        padding: 15px;
+    }
+}
+
+
+/* Setup Finder recommendation */
+
+#setup-result {
+    background-color: #272039;
+    color: #d8baff;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 4px solid #b78aff;
+}
+
+
+/* eDPI Calculator result */
+
+#edpi-result {
+    background-color: #272039;
+    color: #d8baff;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 4px solid #b78aff;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Sensitivity Converter result */
+
+#converter-result {
+    background-color: #272039;
+    color: #d8baff;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 4px solid #b78aff;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Gaming equipment product cards */
+
+.product-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.product-card p {
+    flex-grow: 1;
+}
+
+.product-card .button {
+    text-align: center;
+    margin: 10px 0 0;
+}
+
+/* Product images on mobile devices */
+
+@media (max-width: 768px) {
+
+    .product-card img {
+        height: 180px;
+    }
+
+}
+
+/* Product card interaction */
+
+.product-card {
+    transition: transform 0.2s ease,
+                border-color 0.2s ease;
+}
+
+.product-card:hover,
+.product-card:focus-within {
+    transform: translateY(-4px);
+    border-color: #b78aff;
+}
+
+/* Accessible keyboard focus */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #b78aff;
+    outline-offset: 4px;
+}
+
+/* Respect reduced motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .product-card {
+        transition: none;
+    }
+
+    .product-card:hover,
+    .product-card:focus-within {
+        transform: none;
+    }
+
+}
+
+
+
+/* Mouse grip guide image styling */
+#grip-guide .product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    background-color: #24242e;
+}
+@media (max-width: 768px) {
+    #grip-guide .product-card img { height: auto; }
+}
+
+/* Contact page form styling */
+
+#contact-form {
+    max-width: 700px;
+    background-color: #24242e;
+    padding: 25px;
+    border: 1px solid #44444e;
+    border-radius: 8px;
+}
+
+.contact-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.contact-field label {
+    font-weight: bold;
+    color: #b78aff;
+}
+
+.contact-field input,
+.contact-field select,
+.contact-field textarea {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    background-color: #15151b;
+    color: #ffffff;
+    border: 1px solid #555560;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+.contact-field textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.form-help {
+    color: #c5c5cf;
+    font-size: 14px;
+}
+
+#contact-form button {
+    margin: 5px 10px 5px 0;
+}
+
+#contact-result:not(:empty) {
+    padding: 15px;
+    background-color: #252035;
+    border-left: 4px solid #b78aff;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+/* Frequently asked questions */
+
+#faq details {
+    background-color: #24242e;
+    border: 1px solid #44444e;
+    border-radius: 6px;
+    padding: 15px;
+    margin-bottom: 12px;
+}
+
+#faq summary {
+    color: #b78aff;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#faq details[open] {
+    border-color: #b78aff;
+}
+
+#faq details p {
+    margin-top: 15px;
+    line-height: 1.6;
+}
+
+#faq summary:focus-visible {
+    outline: 3px solid #b78aff;
+    outline-offset: 4px;
+}
+
+/* Responsive contact page */
+
+@media (max-width: 768px) {
+
+    #contact-form {
+        padding: 15px;
+    }
+
+    #contact-form button {
+        width: 100%;
+        margin: 5px 0;
+    }
+
+}

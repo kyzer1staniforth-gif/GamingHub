@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Setup Finder - GamingHub</title>
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>GamingHub.</h1>
+
+        <nav class="topnav">
+            <a href="home.html">Home</a>
+            <a href="Shop.html">Shop</a>
+            <a class="active" href="Setup-finder.html">Find your setup</a>
+            <a href="Tools.html">Tools</a>
+            <a href="Mouse-finder.html">Mouse Finder</a>
+            <a href="Contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero1">
+            <h2>Build Your Perfect Gaming Setup</h2>
+
+            <p>
+                Discover gaming equipment based on your
+                playstyle, budget and personal preferences.
+            </p>
+        </section>
+
+        <!-- Setup questionnaire -->
+
+        <section>
+
+            <h2>Setup Finder Questionnaire</h2>
+
+            <form id="setup-form">
+
+                <label for="playstyle">What is your gaming playstyle?</label>
+                <br>
+
+                <select id="playstyle">
+                    <option value="competitive">Competitive FPS</option>
+                    <option value="casual">Casual Gaming</option>
+                    <option value="mixed">Mixed Gaming</option>
+                </select>
+
+                <br><br>
+
+                <label for="setup-budget">What is your budget?</label>
+                <br>
+
+                <select id="setup-budget">
+                    <option value="low">Under £250</option>
+                    <option value="medium">£250 - £500</option>
+                    <option value="high">£500 - £1000</option>
+                    <option value="premium">Over £1000</option>
+                </select>
+
+                <br><br>
+
+                <label for="equipment">What equipment do you need?</label>
+                <br>
+
+                <select id="equipment">
+                    <option value="complete">Complete Peripheral Setup</option>
+                    <option value="mouse">Gaming Mouse</option>
+                    <option value="keyboard">Gaming Keyboard</option>
+                    <option value="headset">Gaming Headset</option>
+                    <option value="monitor">Gaming Monitor</option>
+                </select>
+
+                <br><br>
+
+                <button type="button" id="build-setup">
+                    Build My Setup
+                </button>
+
+                <button type="reset">
+                    Reset Choices
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- Recommendation output -->
+
+        <section>
+
+            <h2>Your Recommended Setup</h2>
+
+            <p id="setup-result" aria-live="polite">
+                Your recommended gaming setup will appear here.
+            </p>
+
+        </section>
+
+        <!-- Gaming advice -->
+
+        <section>
+
+            <h2>Choosing the Right Equipment</h2>
+
+            <div class="card-container">
+
+                <article>
+                    <h3>Competitive Gaming</h3>
+                    <p>
+                        Prioritise responsive peripherals,
+                        lightweight mice and high refresh rate monitors.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Casual Gaming</h3>
+                    <p>
+                        Focus on comfort, affordability and
+                        equipment suitable for longer gaming sessions.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Mixed Gaming</h3>
+                    <p>
+                        Choose versatile equipment that balances
+                        performance, comfort and value.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <aside>
+
+            <h3>Need Help Choosing a Mouse?</h3>
+
+            <p>
+                Use our Mouse Finder for more personalised advice.
+            </p>
+
+            <a href="Mouse-finder.html">Open Mouse Finder</a>
+
+        </aside>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 GamingHub. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

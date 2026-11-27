@@ -1,0 +1,413 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Find your ideal gaming mouse based on your grip style,
+        hand size, weight preference and budget.">
+
+    <title>Mouse Finder - GamingHub</title>
+
+    <link rel="stylesheet" href="stylesheet.css">
+
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- Header and navigation -->
+
+    <header>
+
+        <h1>GamingHub.</h1>
+
+        <nav class="topnav" aria-label="Main navigation">
+
+            <a href="home.html">Home</a>
+            <a href="Shop.html">Shop</a>
+            <a href="Setup-finder.html">Find your setup</a>
+            <a href="Tools.html">Tools</a>
+            <a href="Mouse-finder.html" class="active" aria-current="page">Mouse Finder</a>
+            <a href="Contact.html">Contact</a>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- Mouse Finder introduction -->
+
+        <section class="hero1">
+
+            <h2>Find Your Perfect Gaming Mouse</h2>
+
+            <p>
+                Discover a gaming mouse suited to your grip style,
+                hand size, weight preference and budget.
+            </p>
+
+            <a class="button" href="#mouse-questionnaire">
+                Start Questionnaire
+            </a>
+
+            <a class="button" href="#grip-guide">
+                View Grip Guide
+            </a>
+
+        </section>
+
+        <!-- Mouse Finder questionnaire -->
+
+        <section id="mouse-questionnaire">
+
+            <h2>Mouse Finder Questionnaire</h2>
+
+            <p>
+                Answer the following questions to receive
+                a personalised mouse recommendation.
+            </p>
+
+            <p>
+                Unsure which grip style you use?
+                <a href="#grip-guide">View our mouse grip guide.</a>
+            </p>
+
+            <form id="mouse-form">
+
+                <label for="grip">
+                    What is your mouse grip style?
+                </label>
+
+                <br>
+
+                <select id="grip">
+
+                    <option value="palm">Palm Grip</option>
+                    <option value="claw">Claw Grip</option>
+                    <option value="fingertip">Fingertip Grip</option>
+                    <option value="unsure">Not Sure</option>
+
+                </select>
+
+                <br><br>
+
+                <label for="hand-size">
+                    What is your hand size?
+                </label>
+
+                <br>
+
+                <select id="hand-size">
+
+                    <option value="small">Small</option>
+                    <option value="medium">Medium</option>
+                    <option value="large">Large</option>
+
+                </select>
+
+                <br><br>
+
+                <label for="weight">
+                    What mouse weight do you prefer?
+                </label>
+
+                <br>
+
+                <select id="weight">
+
+                    <option value="light">
+                        Lightweight (Under 60g)
+                    </option>
+
+                    <option value="medium">
+                        Medium Weight (60g - 80g)
+                    </option>
+
+                    <option value="heavy">
+                        Heavyweight (Over 80g)
+                    </option>
+
+                </select>
+
+                <br><br>
+
+                <label for="connection">
+                    What connection type do you prefer?
+                </label>
+
+                <br>
+
+                <select id="connection">
+
+                    <option value="wired">Wired</option>
+                    <option value="wireless">Wireless</option>
+                    <option value="either">No Preference</option>
+
+                </select>
+
+                <br><br>
+
+                <label for="budget">
+                    What is your budget?
+                </label>
+
+                <br>
+
+                <select id="budget">
+
+                    <option value="low">Under £50</option>
+
+                    <option value="medium">
+                        £50 - £100
+                    </option>
+
+                    <option value="high">Over £100</option>
+
+                </select>
+
+                <br><br>
+
+                <button type="button" id="find-mouse">
+                    Find My Mouse
+                </button>
+
+                <button type="reset">
+                    Reset Choices
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- Personalised recommendation -->
+
+        <section>
+
+            <h2>Your Recommendation</h2>
+
+            <p id="mouse-result" aria-live="polite">
+                Your recommended mouse type will appear here.
+            </p>
+
+            <p>
+                Recommendations are based on your selected
+                preferences and are intended to help guide
+                your purchasing decisions.
+            </p>
+
+        </section>
+
+        <!-- Visual mouse grip guide -->
+
+        <section id="grip-guide">
+
+            <h2>Understanding Mouse Grip Styles</h2>
+
+            <p>
+                Understanding your grip style can help you choose
+                a gaming mouse that matches your comfort,
+                control and aiming preferences.
+            </p>
+
+            <div class="card-container">
+
+                <!-- Palm grip -->
+
+                <article class="product-card">
+
+                    <img src="images/palm.webp"
+                        alt="Palm grip with the hand resting across the mouse"
+                        loading="lazy">
+
+                    <h3>Palm Grip</h3>
+
+                    <p>
+                        The palm rests against the mouse
+                        while the fingers remain relaxed.
+                    </p>
+
+                    <p>
+                        <strong>Suitable for:</strong>
+                        Comfort, relaxed aiming and longer
+                        gaming sessions.
+                    </p>
+
+                    <p>
+                        <strong>Recommended shape:</strong>
+                        Larger ergonomic mice with good
+                        palm support.
+                    </p>
+
+                </article>
+
+                <!-- Claw grip -->
+
+                <article class="product-card">
+
+                    <img src="images/claw.webp"
+                        alt="Claw grip with arched fingers and partial palm contact"
+                        loading="lazy">
+
+                    <h3>Claw Grip</h3>
+
+                    <p>
+                        The fingers are arched while part
+                        of the palm remains in contact
+                        with the mouse.
+                    </p>
+
+                    <p>
+                        <strong>Suitable for:</strong>
+                        A balance between stability,
+                        quick flicks and precise adjustments.
+                    </p>
+
+                    <p>
+                        <strong>Recommended shape:</strong>
+                        Mice with a raised rear hump
+                        and comfortable finger positioning.
+                    </p>
+
+                </article>
+
+                <!-- Fingertip grip -->
+
+                <article class="product-card">
+
+                    <img src="images/fingertip.webp"
+                        alt="Fingertip grip with no palm contact against the mouse"
+                        loading="lazy">
+
+                    <h3>Fingertip Grip</h3>
+
+                    <p>
+                        The mouse is controlled using the
+                        fingertips without the palm resting
+                        against it.
+                    </p>
+
+                    <p>
+                        <strong>Suitable for:</strong>
+                        Small aiming adjustments and
+                        freedom of movement.
+                    </p>
+
+                    <p>
+                        <strong>Recommended shape:</strong>
+                        Compact and lightweight gaming mice.
+                    </p>
+
+                </article>
+
+            </div>
+
+            <p>
+                There is no universally best grip style.
+                Choose the grip that feels most natural
+                and comfortable for you.
+            </p>
+
+            <a class="button" href="#mouse-questionnaire">
+                Return to Questionnaire
+            </a>
+
+        </section>
+
+        <!-- Additional mouse buying advice -->
+
+        <section>
+
+            <h2>What Makes a Good Gaming Mouse?</h2>
+
+            <div class="card-container">
+
+                <article>
+
+                    <h3>Mouse Shape</h3>
+
+                    <p>
+                        A comfortable mouse shape can improve
+                        control and reduce discomfort during
+                        longer gaming sessions.
+                    </p>
+
+                </article>
+
+                <article>
+
+                    <h3>Mouse Weight</h3>
+
+                    <p>
+                        Lightweight mice can make rapid movements
+                        easier, while heavier mice may provide
+                        a greater sense of stability for some users.
+                    </p>
+
+                </article>
+
+                <article>
+
+                    <h3>Sensor Performance</h3>
+
+                    <p>
+                        An accurate and reliable sensor helps
+                        ensure that physical mouse movements
+                        are represented consistently in-game.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Gaming tools promotion -->
+
+        <aside>
+
+            <h3>Improve Your Mouse Sensitivity</h3>
+
+            <p>
+                Use our interactive gaming tools to calculate
+                your effective DPI and convert your sensitivity
+                between competitive FPS games.
+            </p>
+
+            <a class="button" href="Tools.html#edpi-calculator">
+                eDPI Calculator
+            </a>
+
+            <a class="button" href="Tools.html#sensitivity-converter">
+                Sensitivity Converter
+            </a>
+
+        </aside>
+
+    </main>
+
+    <!-- Website footer -->
+
+    <footer>
+
+        <p>&copy; 2026 GamingHub. All rights reserved.</p>
+
+        <p>
+            <a href="home.html">Home</a> |
+            <a href="Shop.html">Shop</a> |
+            <a href="Contact.html">Contact Us</a>
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

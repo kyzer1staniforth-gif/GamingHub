@@ -1,0 +1,387 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Calculate your effective DPI and convert your
+        gaming sensitivity using GamingHub's interactive tools.">
+
+    <title>Gaming Tools - GamingHub</title>
+
+    <link rel="stylesheet" href="stylesheet.css">
+
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- Header and navigation -->
+
+    <header>
+
+        <h1>GamingHub.</h1>
+
+        <nav class="topnav" aria-label="Main navigation">
+
+            <a href="home.html">Home</a>
+            <a href="Shop.html">Shop</a>
+            <a href="Setup-finder.html">Find your setup</a>
+            <a href="Tools.html" class="active" aria-current="page">Tools</a>
+            <a href="Mouse-finder.html">Mouse Finder</a>
+            <a href="Contact.html">Contact</a>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- Gaming tools introduction -->
+
+        <section class="hero1">
+
+            <h2>Gaming Tools</h2>
+
+            <p>
+                Improve your gaming experience with our
+                interactive calculators and sensitivity tools.
+            </p>
+
+            <a class="button" href="#edpi-calculator">
+                eDPI Calculator
+            </a>
+
+            <a class="button" href="#sensitivity-converter">
+                Sensitivity Converter
+            </a>
+
+        </section>
+
+        <!-- eDPI Calculator -->
+
+        <section id="edpi-calculator">
+
+            <h2>eDPI Calculator</h2>
+
+            <p>
+                Calculate your effective mouse sensitivity
+                using your mouse DPI and in-game sensitivity.
+            </p>
+
+            <form id="edpi-form">
+
+                <label for="dpi">Mouse DPI</label>
+
+                <br>
+
+                <input type="number"
+                    id="dpi"
+                    placeholder="Example: 1600"
+                    step="1"
+                    required>
+
+                <br><br>
+
+                <label for="sensitivity">
+                    In-game Sensitivity
+                </label>
+
+                <br>
+
+                <input type="number"
+                    id="sensitivity"
+                    placeholder="Example: 0.14"
+                    step="any"
+                    required>
+
+                <br><br>
+
+                <button type="button" id="calculate-edpi">
+                    Calculate eDPI
+                </button>
+
+                <button type="reset">
+                    Reset Calculator
+                </button>
+
+            </form>
+
+            <h3>Your Result</h3>
+
+            <p id="edpi-result" aria-live="polite">
+                Your effective DPI will appear here.
+            </p>
+
+        </section>
+
+        <!-- Understanding eDPI -->
+
+        <section>
+
+            <h2>Understanding eDPI</h2>
+
+            <div class="card-container">
+
+                <article>
+
+                    <h3>What is DPI?</h3>
+
+                    <p>
+                        DPI stands for dots per inch.
+                        It describes how many movement counts
+                        a mouse reports per inch of physical
+                        movement.
+                    </p>
+
+                </article>
+
+                <article>
+
+                    <h3>What is Sensitivity?</h3>
+
+                    <p>
+                        In-game sensitivity determines how
+                        strongly a game responds to mouse
+                        movement.
+                    </p>
+
+                </article>
+
+                <article>
+
+                    <h3>What is eDPI?</h3>
+
+                    <p>
+                        Effective DPI combines mouse DPI and
+                        in-game sensitivity into a single value.
+                        This allows players to compare mouse
+                        sensitivity within the same game.
+                    </p>
+
+                </article>
+
+            </div>
+
+            <aside>
+
+                <h3>How is eDPI calculated?</h3>
+
+                <p>
+                    <strong>
+                        eDPI = Mouse DPI × In-game Sensitivity
+                    </strong>
+                </p>
+
+                <p>
+                    For example, a mouse DPI of 1600 and
+                    an in-game sensitivity of 0.14 produces
+                    an effective DPI of 224.
+                </p>
+
+            </aside>
+
+        </section>
+
+        <!-- Sensitivity Converter -->
+
+        <section id="sensitivity-converter">
+
+            <h2>Sensitivity Converter</h2>
+
+            <p>
+                Convert your mouse sensitivity between
+                different competitive FPS games while
+                maintaining a similar physical turning distance.
+            </p>
+
+            <form id="converter-form">
+
+                <label for="from-game">
+                    Convert From
+                </label>
+
+                <br>
+
+                <select id="from-game">
+
+                    <option value="valorant">
+                        Valorant
+                    </option>
+
+                    <option value="cs2">
+                        Counter-Strike 2
+                    </option>
+
+                    <option value="apex">
+                        Apex Legends
+                    </option>
+
+                    <option value="overwatch">
+                        Overwatch 2
+                    </option>
+
+                </select>
+
+                <br><br>
+
+                <label for="to-game">
+                    Convert To
+                </label>
+
+                <br>
+
+                <select id="to-game">
+
+                    <option value="cs2">
+                        Counter-Strike 2
+                    </option>
+
+                    <option value="valorant">
+                        Valorant
+                    </option>
+
+                    <option value="apex">
+                        Apex Legends
+                    </option>
+
+                    <option value="overwatch">
+                        Overwatch 2
+                    </option>
+
+                </select>
+
+                <br><br>
+
+                <label for="current-sensitivity">
+                    Current Sensitivity
+                </label>
+
+                <br>
+
+                <input type="number"
+                    id="current-sensitivity"
+                    placeholder="Example: 0.14"
+                    min="0.0001"
+                    step="any"
+                    required>
+
+                <br><br>
+
+                <button type="button" id="convert-sensitivity">
+                    Convert Sensitivity
+                </button>
+
+                <button type="reset">
+                    Reset Converter
+                </button>
+
+            </form>
+
+            <h3>Your Converted Sensitivity</h3>
+
+            <p id="converter-result" aria-live="polite">
+                Your converted sensitivity will appear here.
+            </p>
+
+            <p>
+                Keep your mouse DPI the same when switching
+                games. Results are based on standard
+                hip-fire sensitivity.
+            </p>
+
+        </section>
+
+        <!-- Understanding sensitivity conversion -->
+
+        <section>
+
+            <h2>Understanding Sensitivity Conversion</h2>
+
+            <div class="card-container">
+
+                <article>
+
+                    <h3>Consistent Mouse Movement</h3>
+
+                    <p>
+                        Sensitivity conversion helps maintain
+                        a similar physical turning distance
+                        when switching between games.
+                    </p>
+
+                </article>
+
+                <article>
+
+                    <h3>Different Game Settings</h3>
+
+                    <p>
+                        Different games use different
+                        sensitivity scales, meaning that
+                        identical sensitivity values may
+                        produce different turning speeds.
+                    </p>
+
+                </article>
+
+                <article>
+
+                    <h3>Conversion Limitations</h3>
+
+                    <p>
+                        Converted sensitivity may feel
+                        different depending on field of view,
+                        scoped sensitivity and individual
+                        game settings.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Mouse Finder promotion -->
+
+        <aside>
+
+            <h3>Find Your Ideal Gaming Mouse</h3>
+
+            <p>
+                Use our Mouse Finder to discover equipment
+                suited to your personal preferences.
+            </p>
+
+            <a class="button" href="Mouse-finder.html">
+                Open Mouse Finder
+            </a>
+
+        </aside>
+
+    </main>
+
+    <!-- Website footer -->
+
+    <footer>
+
+        <p>&copy; 2026 GamingHub. All rights reserved.</p>
+
+        <p>
+            <a href="home.html">Home</a> |
+            <a href="Shop.html">Shop</a> |
+            <a href="Contact.html">Contact Us</a>
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
